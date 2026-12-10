@@ -4,8 +4,8 @@ class Solution {
         HashSet<Integer> set = new HashSet<>();
         List<Integer> result = new ArrayList<>();
 
-        for(int x : nums) {
-            set.add(x);
+        for(int j=0;j<nums.length;j++) {
+            set.add(nums[j]);
         }
 
         for(int i = 1; i <= nums.length; i++) {
