@@ -30,18 +30,18 @@ class Solution {
     public int firstMissingPositive(int[] nums) {
         int n = nums.length;
 
-        boolean[] hash = new boolean[n + 1];
+        int[] hash = new int[n + 1];
 
 
         for (int i = 0; i < n; i++) {
             if (nums[i] > 0 && nums[i] <= n) {
-                hash[nums[i]] = true;
+                hash[nums[i]] = 1;
             }
         }
 
    
         for (int i = 1; i <= n; i++) {
-            if (!hash[i]) {
+            if (hash[i]==0) {
                 return i;
             }
         }
